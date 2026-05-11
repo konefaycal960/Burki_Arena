@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "195732294164",
+    "project_id": "faso-sports",
+    "storage_bucket": "faso-sports.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:195732294164:android:cd307a1cdcbc18d61ab501",
+        "android_client_info": {
+          "package_name": "com.example.burki_arena"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoGbhL3-wpVFE2x6vTL2guC65RRtvLeQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:195732294164:android:4adee3508fff5af11ab501",
+        "android_client_info": {
+          "package_name": "com.example.faso_sports"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoGbhL3-wpVFE2x6vTL2guC65RRtvLeQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

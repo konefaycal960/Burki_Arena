@@ -1,0 +1,17 @@
+const List<String> sportsAfrique = [
+  'Football',
+  'Basketball',
+  'Athlétisme',
+  'Natation',
+  'Handball',
+  'Volleyball',
+  'Rugby',
+  'Boxe',
+  'Judo',
+  'Tennis',
+  'Cyclisme',
+  'Lutte traditionnelle',
+  'Haltérophilie',
+  'Karate',
+  'Taekwondo',
+];
